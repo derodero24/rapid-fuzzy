@@ -1,6 +1,6 @@
 {
   "name": "rapid-fuzzy-wasm32-wasi",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "main": "rapid-fuzzy.wasi.cjs",
   "files": [
     "rapid-fuzzy.wasm32-wasi.wasm",
@@ -48,7 +48,7 @@
   "type": "module",
   "dependencies": {
     "@napi-rs/wasm-runtime": "~1.2.4",
-    "@emnapi/core": "2.0.0-alpha.6",
-    "@emnapi/runtime": "2.0.0-alpha.6"
+    "@emnapi/core": "2.0.0-beta.3",
+    "@emnapi/runtime": "2.0.0-beta.3"
   }
 }
