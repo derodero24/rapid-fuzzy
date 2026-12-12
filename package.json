@@ -219,7 +219,7 @@
     "@napi-rs/cli": "^3.9.1",
     "@napi-rs/wasm-runtime": "^1.1.6",
     "@playwright/test": "^1.61.1",
-    "@tybys/wasm-util": "^0.10.3",
+    "@tybys/wasm-util": "^0.11.0",
     "@types-node-20.11/node": "npm:@types/node@20.11.30",
     "@types-node-22.10/node": "npm:@types/node@22.10.7",
     "@types/node": "^26.0.0",
