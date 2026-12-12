@@ -410,7 +410,7 @@ jobs:
           # not to the target/llvm-cov-target/ of a plain `cargo llvm-cov` run,
           # and an exact hit on the old cache would never be replaced.
           key: instrumented
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2.90.17
         with:
           tool: cargo-llvm-cov
       - run: pnpm install --frozen-lockfile
@@ -484,7 +484,7 @@ jobs:
           shared-key: build-wasm-bindgen
       - run: pnpm install --frozen-lockfile
       - name: Install wasm-pack
-        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2.90.17
         with:
           tool: wasm-pack@0.15.1
       - name: Install binaryen
