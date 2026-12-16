@@ -182,7 +182,7 @@ jobs:
         if: ${{ matrix.settings.use-zig }}
         uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2.91.2
         with:
-          tool: cargo-zigbuild@0.24.1
+          tool: cargo-zigbuild@0.25.0
 
       - name: Build
         run: >-
