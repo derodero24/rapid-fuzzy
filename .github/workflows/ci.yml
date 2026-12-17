@@ -23,6 +23,12 @@ on:
     # the PR, so every PR runs the workflow, and the plan job skips the other
     # jobs when the PR only touches the paths ignored above ("CI Complete"
     # still reports). Keep the plan job's pattern in sync with the list above.
+  # The Release workflow dispatches CI on the version PR's branch: that branch
+  # is pushed with GITHUB_TOKEN, so its pull_request runs wait for a
+  # maintainer's approval, while a dispatched run starts at once and reports
+  # its checks (CI Complete among them) on the PR's head commit. A dispatched
+  # run is planned like a push: it builds every target.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -78,7 +84,7 @@ jobs:
             files=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/files" --paginate --jq '.[].filename')
             labels=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq '.labels[].name')
             # The push trigger's paths-ignore list, as a regular expression.
-            if ! grep -Ev '(\.md$|^\.github/ISSUE_TEMPLATE/|^\.github/assets/|^\.github/CODEOWNERS$|^\.github/FUNDING\.yml$|^site/)' <<< "$files" | grep -q .; then
+            if ! grep -Evq '(\.md$|^\.github/ISSUE_TEMPLATE/|^\.github/assets/|^\.github/CODEOWNERS$|^\.github/FUNDING\.yml$|^site/)' <<< "$files"; then
               run_ci=false
             fi
             if grep -Eq '^(site/|\.github/workflows/ci\.yml$)' <<< "$files"; then

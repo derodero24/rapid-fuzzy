@@ -21,6 +21,7 @@ jobs:
     permissions:
       contents: write # changesets/action pushes the version branch
       pull-requests: write # changesets/action and `gh pr` open/update the PRs
+      actions: write # `gh workflow run` starts CI on the version PR
     env:
       LEFTHOOK: "0"
     steps:
@@ -43,6 +44,18 @@ jobs:
           version-script: pnpm changeset:version
           pr-title: "chore(release): version packages"
           commit-message: "chore(release): version packages"
+
+      # changesets/action pushes the version PR branch with GITHUB_TOKEN, so
+      # the PR's own CI runs wait for a maintainer's approval, and every push
+      # to develop replaces them with new ones. workflow_dispatch is one of
+      # the events that GITHUB_TOKEN may start: the dispatched run checks the
+      # head commit of the branch, and its checks, CI Complete among them,
+      # show on the pull request.
+      - name: Run CI on the version PR
+        if: steps.changesets.outputs.has-changesets == 'true' && steps.changesets.outputs.pr-number != ''
+        run: gh workflow run ci.yml --repo "$GITHUB_REPOSITORY" --ref changeset-release/develop
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Create or update release PR
         if: steps.changesets.outputs.has-changesets == 'false'
