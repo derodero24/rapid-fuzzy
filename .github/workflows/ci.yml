@@ -25,9 +25,9 @@ on:
     # still reports). Keep the plan job's pattern in sync with the list above.
   # The Release workflow dispatches CI on the version PR's branch: that branch
   # is pushed with GITHUB_TOKEN, so its pull_request runs wait for a
-  # maintainer's approval, while a dispatched run starts at once and reports
-  # its checks (CI Complete among them) on the PR's head commit. A dispatched
-  # run is planned like a push: it builds every target.
+  # maintainer's approval, while a dispatched run starts at once and records
+  # its check runs (CI Complete among them) on the branch's head commit. A
+  # dispatched run is planned like a push: it builds every target.
   workflow_dispatch:
 
 permissions:
