@@ -47,7 +47,7 @@ jobs:
         run: cargo codspeed build -p rapid-fuzzy-bench
 
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@3035313c2eadbc2a714709ef24bffd2f82b9c469 # v5
+        uses: CodSpeedHQ/action@01e9a8a1ba73bc29137fe35fcee980e6c565fe16 # v5
         with:
           mode: simulation
           run: cargo codspeed run -p rapid-fuzzy-bench
