@@ -39,7 +39,7 @@ jobs:
           shared-key: codspeed
 
       - name: Install cargo-codspeed
-        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-codspeed
 
@@ -47,7 +47,7 @@ jobs:
         run: cargo codspeed build -p rapid-fuzzy-bench
 
       - name: Run benchmarks
-        uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5
+        uses: CodSpeedHQ/action@3035313c2eadbc2a714709ef24bffd2f82b9c469 # v5
         with:
           mode: simulation
           run: cargo codspeed run -p rapid-fuzzy-bench
