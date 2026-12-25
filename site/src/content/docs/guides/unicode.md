@@ -45,7 +45,6 @@ Strings are converted to UTF-8 on their way into Rust, so a lone UTF-16 surrogat
 
 - `search()`, `closest()` and `FuzzyIndex` then return the converted copy, which is not `===` your string. Use `result.index` to get your own.
 - The distance functions treat every lone surrogate as the same character.
-- The WASI fallback build reads a lone surrogate as the start of a pair and swallows the character after it (a bug in its emnapi runtime), so its results for such strings differ.
 
 Clean such strings with [`String.prototype.toWellFormed()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toWellFormed) before passing them in.
 
