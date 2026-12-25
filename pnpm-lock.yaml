@@ -257,7 +257,7 @@ importers:
         version: 2.2.6
       fuzzysort:
         specifier: ^4.0.2
-        version: 4.0.2
+        version: 4.1.0
       lefthook:
         specifier: ^2.1.4
         version: 2.3.3
@@ -1626,8 +1626,8 @@ packages:
   fuzzball@2.2.6:
     resolution: {integrity: sha512-RFYKY0GGDOmocz6rYmvOk9qOnV2UCsLHbVPl5zfZVvcdBlilDg/84WSgAvOCGDq+UEnpnqjZMHk6a/hamC5VuQ==}
 
-  fuzzysort@4.0.2:
-    resolution: {integrity: sha512-3c7yD6rK1EXIsqpcu1ZVzXJugODWNMzvUij6yTiziaAHrpNS8kzFOI9mJLE8pmG4K9JOaVgzQRgklfOEk8f4Tg==}
+  fuzzysort@4.1.0:
+    resolution: {integrity: sha512-PY29HdjM+bKeYODCZ2xCY+VMaPQ4Gk0XUyhdQk6hYrdszNdXyHr34IqE3v2ltm7NEOxXgP26u5xeL52/N1qrHg==}
 
   get-caller-file@2.0.5:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
@@ -3275,7 +3275,7 @@ snapshots:
       lodash: 4.18.1
       setimmediate: 1.0.5
 
-  fuzzysort@4.0.2: {}
+  fuzzysort@4.1.0: {}
 
   get-caller-file@2.0.5: {}
 
