@@ -416,7 +416,7 @@ jobs:
           # not to the target/llvm-cov-target/ of a plain `cargo llvm-cov` run,
           # and an exact hit on the old cache would never be replaced.
           key: instrumented
-      - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           tool: cargo-llvm-cov
       - run: pnpm install --frozen-lockfile
@@ -454,7 +454,7 @@ jobs:
       # Upload to Codecov. Pull requests from forks get no OIDC token; the
       # action detects them and falls back to a tokenless upload.
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7
         with:
           files: rust-lcov.info,coverage/lcov.info
           flags: rust,javascript
@@ -462,7 +462,7 @@ jobs:
           # The Codecov CLI release the action downloads (it defaults to the
           # latest one). Renovate updates it through the custom manager in
           # renovate.json, which matches the trailing comment.
-          version: v11.3.2 # codecov-cli
+          version: v11.4.0 # codecov-cli
           # Uploads reach codecov.io now (the repository is activated), so a
           # broken upload on develop turns the job red, while a Codecov outage
           # does not block pull requests.
@@ -490,7 +490,7 @@ jobs:
           shared-key: build-wasm-bindgen
       - run: pnpm install --frozen-lockfile
       - name: Install wasm-pack
-        uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           tool: wasm-pack@0.15.2
       - name: Install binaryen
