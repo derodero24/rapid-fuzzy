@@ -622,14 +622,11 @@ describe.skipIf(!wasmAvailable)('wasm', () => {
       }
     });
 
-    // Known upstream bug, kept visible: @emnapi/core's stringToUTF8 and
-    // lengthBytesUTF8 (2.0.0-alpha.6, and 1.11.3 stable) read every code unit
-    // in 0xD800-0xDFFF as the lead of a surrogate pair and swallow the next
-    // one, so a lone surrogate eats the following character in the WASI
-    // build ('ab\uD800cd' arrives as 'ab𐁣d'), while the native and
-    // browser builds turn it into U+FFFD. `it.fails` passes while the builds
-    // disagree; once a fixed emnapi is pinned this fails, so drop `.fails`.
-    it.fails('handles lone UTF-16 surrogates like native (emnapi bug)', () => {
+    // @emnapi/core before 2.0.0-rc.1 read a lone surrogate in the WASI build
+    // as the lead of a pair and swallowed the next character
+    // ('ab\uD800cd' arrived as 'ab𐁣d'). The native and browser builds turn
+    // it into U+FFFD; the WASI build must agree.
+    it('handles lone UTF-16 surrogates like native', () => {
       const items = ['ab\uD800cd', 'end\uD800', 'x\uDC00y'];
       for (const item of items) {
         expect(wasm.search('', [item], { returnAllOnEmpty: true })[0]?.item).toBe(
