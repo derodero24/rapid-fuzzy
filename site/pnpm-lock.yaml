@@ -191,10 +191,10 @@ importers:
     dependencies:
       '@astrojs/starlight':
         specifier: ^0.43.0
-        version: 0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+        version: 0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
       astro:
         specifier: ^7.4.2
-        version: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+        version: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       fuse.js:
         specifier: ^7.5.0
         version: 7.5.0
@@ -203,16 +203,16 @@ importers:
         version: 4.1.0
       rapid-fuzzy:
         specifier: ^2.2.0
-        version: 2.3.2
+        version: 2.3.3
       starlight-links-validator:
         specifier: ^0.27.0
-        version: 0.27.2(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)
+        version: 0.27.2(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)
       starlight-llms-txt:
         specifier: ^0.12.0
-        version: 0.12.0(@astrojs/markdown-satteri@0.5.1)(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)
+        version: 0.12.0(@astrojs/markdown-satteri@0.5.1)(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)
       starlight-typedoc:
         specifier: ^0.23.1
-        version: 0.23.3(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3))
+        version: 0.23.3(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3))
       typedoc:
         specifier: ^0.28.20
         version: 0.28.20(typescript@6.0.3)
@@ -544,8 +544,8 @@ packages:
   '@emnapi/core@2.0.0-beta.3':
     resolution: {integrity: sha512-KA+gOBtbifRATmUa/Gpf5C2B2EJ0r4brHUT3XSgACeHREcuiObXH56xd+B3fFsEFbUT04VBEe6MuZiCtMp0tQg==}
 
-  '@emnapi/core@2.0.0-beta.6':
-    resolution: {integrity: sha512-gy6sVz/5Zd8ng/46NqnYvef/vGK36Xl4u42VikNBXC2w+T2ISp8x2yRG7yhSEMKTAlAcih3wv4CttlRV8Mg3LA==}
+  '@emnapi/core@2.0.0-rc.1':
+    resolution: {integrity: sha512-FM3prKhH0ouRLDoebSqZ4elRVdy7X8GTuvPd1wC40i2pgrybaFnyFRPhIOW4sT1t5cRTEQU3p/Gn/Hw3ojyIyQ==}
 
   '@emnapi/runtime@1.11.1':
     resolution: {integrity: sha512-vgj7R3y3Wgx24IQaGPA/R6YFXLHVMOZ0uVEyIQPaWs+rd1AzfEMXlAC22FYwO1XkKR6NPsq7mUandH8oIRdZFw==}
@@ -556,8 +556,8 @@ packages:
   '@emnapi/runtime@2.0.0-beta.3':
     resolution: {integrity: sha512-ayb/PyyLzpwRyFVxeC0uoEHu59QlB1iWGcGsOpXQcaB/Dc+uGfBmNmpCHp3HmTT0t8lSsMmg3j7+tdJW/TlHjQ==}
 
-  '@emnapi/runtime@2.0.0-beta.6':
-    resolution: {integrity: sha512-V2j0kebemt51/qkCE7vG9O+XERr8PGKExGEV1JiaCyF/l03+8hAD22gxZkb1YfOQmfcJnrg2WresbRIx3M+TiA==}
+  '@emnapi/runtime@2.0.0-rc.1':
+    resolution: {integrity: sha512-DbKpj29E0YqI5pqqMqMLoV2T3e0Y+i8aODGfIQe2YikQ0a+GZmPWSZqCVVPhHfV/fyQ5M4Vtz/np2MD/eZd24A==}
 
   '@emnapi/wasi-threads@1.2.2':
     resolution: {integrity: sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==}
@@ -1090,8 +1090,8 @@ packages:
     peerDependencies:
       astro: ^4.0.0-beta || ^5.0.0-beta || ^3.3.0 || ^6.0.0-beta || ^7.0.0
 
-  astro@7.5.4:
-    resolution: {integrity: sha512-q+je61ewsDfRQDfDWuK2SUetcvRPvmu93o8w89wuk7NePVxePsj9bthwViUsTmeLIdJ3rtBiPu8sAPdx/fGdaw==}
+  astro@7.5.5:
+    resolution: {integrity: sha512-vPxGQhnruSR17WgLkh49xVuyiJsj6FIhF/QYocqws2H4yK1I5td9LVAUOeVPORxXkw7s4qtsnzr9n7IXk6vgsw==}
     engines: {node: '>=22.23.4', npm: '>=9.6.5', pnpm: '>=7.1.0'}
     hasBin: true
     peerDependencies:
@@ -1898,65 +1898,65 @@ packages:
   radix3@1.1.2:
     resolution: {integrity: sha512-b484I/7b8rDEdSDKckSSBA8knMpcdsXudlE/LNL639wFoHKwLbEkQFZHWEYwDC0wa0FKUcCY+GAF73Z7wxNVFA==}
 
-  rapid-fuzzy-darwin-arm64@2.3.2:
-    resolution: {integrity: sha512-FAulXHUfB5FIqwqkKGp2aJPrAN7EYjHS5JhfYUl87Htjsge125cYe1y24gHz1hvHaf66o9nsdt2eK0r5AKwhdA==}
+  rapid-fuzzy-darwin-arm64@2.3.3:
+    resolution: {integrity: sha512-kuhV5kr3IUhpRR2RIqXPPF1tgiXDINGn5+4mV5bPmKWWmYWrBBNLw40DG1vBd3tn615bjkukJE7o9MrGDTT55w==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [darwin]
 
-  rapid-fuzzy-darwin-x64@2.3.2:
-    resolution: {integrity: sha512-jobL6jcVhFAVER6miOJmsvtJw5Xr8Inn8SIhs4iaEgjQ8dGRa73frUJKTOJmVMzrIXxAqM7iYT67Q6tMC9Tb5w==}
+  rapid-fuzzy-darwin-x64@2.3.3:
+    resolution: {integrity: sha512-wjW4bjUP514Emj/3Cfb8+aloGzVC51ST38yXOJDdafcTiKBvRy94yEWFADDKIxSAkYH2x9T+cNQSoX2CW5HrMw==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [darwin]
 
-  rapid-fuzzy-linux-arm64-gnu@2.3.2:
-    resolution: {integrity: sha512-WslajEpbnunYJmcom/GrHjWpestRhTkdBEZJwiMU2no6aX+8iPmjpgJjo34iDPCV7yc+9JStWz28lTSj889q/w==}
+  rapid-fuzzy-linux-arm64-gnu@2.3.3:
+    resolution: {integrity: sha512-umRxRRG/7fWRXRm7w6SOm97lBRp1c7dyyPUCOY7v9nvmG9kcQylX7YlnpNt7GJA8pSxVVccWH+ODCA0Hsj/ibQ==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  rapid-fuzzy-linux-arm64-musl@2.3.2:
-    resolution: {integrity: sha512-Q94Vgw4rSQnTTeRV5rWlTFDAcVtXuvbObiQAuFlflr8rZusC03HGOaOYKUNAvztL1Sv1UDZuX1f/kG2Zx7khfA==}
+  rapid-fuzzy-linux-arm64-musl@2.3.3:
+    resolution: {integrity: sha512-cg9rKDjbv8BuYPcLsukSA+YoIQr38aqHoBiHESh2Y/yv+LhQuB+TdRYVe9TrCYlBYyH1pKZfZYZiVtTcbxcyPw==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  rapid-fuzzy-linux-x64-gnu@2.3.2:
-    resolution: {integrity: sha512-nHP+gpeuWVYaZwgIUS9fpDpQRP0s+XiSvub6qrqcqXetaOsgrqI+1fAz/Rz2QU41waROUeECX5LEtE7BUYJNmw==}
+  rapid-fuzzy-linux-x64-gnu@2.3.3:
+    resolution: {integrity: sha512-8nkwBBoJJkeQLjeSJGjNUOQ7yywrHZCnxQjjsby3PAOry3i2tyXY3yYHQJClOShj/7xmyjmOVWvUfAwpaNTR2Q==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  rapid-fuzzy-linux-x64-musl@2.3.2:
-    resolution: {integrity: sha512-Gm9W7zuThCRk8Yv8Rl3BWxmUK0lEheKFLWg6j+pyLsKt1hft4PiPaLbvDtNr+7ja30oXayZuRenGCZuq2kBZOw==}
+  rapid-fuzzy-linux-x64-musl@2.3.3:
+    resolution: {integrity: sha512-w14EsSrtFTG2BeruG3BtIFKQdYZwi5R6hJ90LG1G7H6t/9AiyjuXaPWYxBqDRObmZL+GiRSCz1OV/4HO3iLg0A==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  rapid-fuzzy-wasm32-wasi@2.3.2:
-    resolution: {integrity: sha512-vbvXJsHxM6kQE/AjYgf8NyOs26KPkVj7P9bgL31r1HAqBbSGeeGuq5wCymO/L3AYgavPIIhEN7XFY+3ocvdRuA==}
+  rapid-fuzzy-wasm32-wasi@2.3.3:
+    resolution: {integrity: sha512-Q8KgtRB0lsFSkGlB3g84hluVmbYZh1z2Lh+tXQMA5jWkxaiR0zcOdAx+BKSkUkJXBZ1sxIdXdc6S3RacrTQ+Jw==}
     engines: {node: '>=22.13.0 <23.0.0-0 || >=23.5.0'}
     cpu: [wasm32]
 
-  rapid-fuzzy-win32-arm64-msvc@2.3.2:
-    resolution: {integrity: sha512-bhGFgCPpN6TmYtH1NoOoU/wHXhEAPBVC3wbsnE9rdg1G6MBrXiENBuZBxJW0Cp46AwchwvkxWGfNCoFUHEI4mw==}
+  rapid-fuzzy-win32-arm64-msvc@2.3.3:
+    resolution: {integrity: sha512-R9JBwuyEH3XwthDUoEkIm7BjGYEmce7QS3VEeIlGUn3slJvcqO59A+W6PYG7rxdPc6A8LXdc+fLk5aWiNhL3ag==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [win32]
 
-  rapid-fuzzy-win32-x64-msvc@2.3.2:
-    resolution: {integrity: sha512-4TbZw9IcGCMdMyd20aPalBY0as9mV3qjk9XXyb//s+uYIL5IkpHlrya6YEiJXSh9zu7i2FcLmFJyGWjR59ylag==}
+  rapid-fuzzy-win32-x64-msvc@2.3.3:
+    resolution: {integrity: sha512-olaD5Z2DaQrDk5OG4N7Mh1CBDLcfObdEI61be3Z5BF+ofcGkFI6ijEN17kroDZq7LM8HyhexxZX3HgppY9WECw==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [win32]
 
-  rapid-fuzzy@2.3.2:
-    resolution: {integrity: sha512-Q7cU2IbWAOmtpLiElHfu7vbVImhI/HqCYtzDa+nNjBWgqUuvGztHm0sqVXVoTZHm9DZ55re5QZu9shAudyH5dw==}
+  rapid-fuzzy@2.3.3:
+    resolution: {integrity: sha512-t2YTZIJ/Gt2cEJPWc541Bumzo442dI5KRCzwlpzMKViMkZsicpsk8ybH6yryc+rqAJayCbTyC1H7queLQBYphA==}
     engines: {node: '>=22.0.0'}
 
   readdirp@5.1.1:
@@ -2638,18 +2638,18 @@ snapshots:
       github-slugger: 2.0.0
       satteri: 0.11.7
 
-  '@astrojs/mdx@8.2.1(@astrojs/markdown-satteri@0.4.10)(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))':
+  '@astrojs/mdx@8.2.1(@astrojs/markdown-satteri@0.4.10)(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.1
       '@astrojs/markdown-satteri': 0.4.10
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       es-module-lexer: 3.0.6
 
-  '@astrojs/mdx@8.2.1(@astrojs/markdown-satteri@0.5.1)(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))':
+  '@astrojs/mdx@8.2.1(@astrojs/markdown-satteri@0.5.1)(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.14.1
       '@astrojs/markdown-satteri': 0.5.1
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       es-module-lexer: 3.0.6
 
   '@astrojs/prism@4.1.2':
@@ -2666,16 +2666,16 @@ snapshots:
       sitemap: 10.0.0
       zod: 4.6.7
 
-  '@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)':
+  '@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@astrojs/markdown-satteri': 0.4.10
-      '@astrojs/mdx': 8.2.1(@astrojs/markdown-satteri@0.4.10)(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))
+      '@astrojs/mdx': 8.2.1(@astrojs/markdown-satteri@0.4.10)(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))
       '@astrojs/sitemap': 3.7.8
       '@pagefind/default-ui': 1.6.0
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
-      astro-expressive-code: 0.44.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
+      astro-expressive-code: 0.44.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))
       bcp-47: 2.1.2
       hast-util-format: 1.1.0
       hast-util-select: 6.0.5
@@ -2859,7 +2859,7 @@ snapshots:
       '@emnapi/wasi-threads': 2.2.0
       tslib: 2.9.1
 
-  '@emnapi/core@2.0.0-beta.6':
+  '@emnapi/core@2.0.0-rc.1':
     dependencies:
       '@emnapi/wasi-threads': 2.3.0
       tslib: 2.9.1
@@ -2879,7 +2879,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@emnapi/runtime@2.0.0-beta.6':
+  '@emnapi/runtime@2.0.0-rc.1':
     dependencies:
       tslib: 2.9.1
     optional: true
@@ -3060,10 +3060,10 @@ snapshots:
       '@tybys/wasm-util': 0.11.3
     optional: true
 
-  '@napi-rs/wasm-runtime@1.3.1(@emnapi/core@2.0.0-beta.6)(@emnapi/runtime@2.0.0-beta.6)':
+  '@napi-rs/wasm-runtime@1.3.1(@emnapi/core@2.0.0-rc.1)(@emnapi/runtime@2.0.0-rc.1)':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.6
-      '@emnapi/runtime': 2.0.0-beta.6
+      '@emnapi/core': 2.0.0-rc.1
+      '@emnapi/runtime': 2.0.0-rc.1
       '@tybys/wasm-util': 0.11.3
     optional: true
 
@@ -3348,13 +3348,13 @@ snapshots:
 
   aria-query@5.3.2: {}
 
-  astro-expressive-code@0.44.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1)):
+  astro-expressive-code@0.44.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1)):
     dependencies:
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       rehype-expressive-code: 0.44.4
       url-extras: 0.1.0
 
-  astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1):
+  astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.6.0
       '@astrojs/internal-helpers': 0.14.1
@@ -4430,48 +4430,48 @@ snapshots:
 
   radix3@1.1.2: {}
 
-  rapid-fuzzy-darwin-arm64@2.3.2:
+  rapid-fuzzy-darwin-arm64@2.3.3:
     optional: true
 
-  rapid-fuzzy-darwin-x64@2.3.2:
+  rapid-fuzzy-darwin-x64@2.3.3:
     optional: true
 
-  rapid-fuzzy-linux-arm64-gnu@2.3.2:
+  rapid-fuzzy-linux-arm64-gnu@2.3.3:
     optional: true
 
-  rapid-fuzzy-linux-arm64-musl@2.3.2:
+  rapid-fuzzy-linux-arm64-musl@2.3.3:
     optional: true
 
-  rapid-fuzzy-linux-x64-gnu@2.3.2:
+  rapid-fuzzy-linux-x64-gnu@2.3.3:
     optional: true
 
-  rapid-fuzzy-linux-x64-musl@2.3.2:
+  rapid-fuzzy-linux-x64-musl@2.3.3:
     optional: true
 
-  rapid-fuzzy-wasm32-wasi@2.3.2:
+  rapid-fuzzy-wasm32-wasi@2.3.3:
     dependencies:
-      '@emnapi/core': 2.0.0-beta.6
-      '@emnapi/runtime': 2.0.0-beta.6
-      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@2.0.0-beta.6)(@emnapi/runtime@2.0.0-beta.6)
+      '@emnapi/core': 2.0.0-rc.1
+      '@emnapi/runtime': 2.0.0-rc.1
+      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@2.0.0-rc.1)(@emnapi/runtime@2.0.0-rc.1)
     optional: true
 
-  rapid-fuzzy-win32-arm64-msvc@2.3.2:
+  rapid-fuzzy-win32-arm64-msvc@2.3.3:
     optional: true
 
-  rapid-fuzzy-win32-x64-msvc@2.3.2:
+  rapid-fuzzy-win32-x64-msvc@2.3.3:
     optional: true
 
-  rapid-fuzzy@2.3.2:
+  rapid-fuzzy@2.3.3:
     optionalDependencies:
-      rapid-fuzzy-darwin-arm64: 2.3.2
-      rapid-fuzzy-darwin-x64: 2.3.2
-      rapid-fuzzy-linux-arm64-gnu: 2.3.2
-      rapid-fuzzy-linux-arm64-musl: 2.3.2
-      rapid-fuzzy-linux-x64-gnu: 2.3.2
-      rapid-fuzzy-linux-x64-musl: 2.3.2
-      rapid-fuzzy-wasm32-wasi: 2.3.2
-      rapid-fuzzy-win32-arm64-msvc: 2.3.2
-      rapid-fuzzy-win32-x64-msvc: 2.3.2
+      rapid-fuzzy-darwin-arm64: 2.3.3
+      rapid-fuzzy-darwin-x64: 2.3.3
+      rapid-fuzzy-linux-arm64-gnu: 2.3.3
+      rapid-fuzzy-linux-arm64-musl: 2.3.3
+      rapid-fuzzy-linux-x64-gnu: 2.3.3
+      rapid-fuzzy-linux-x64-musl: 2.3.3
+      rapid-fuzzy-wasm32-wasi: 2.3.3
+      rapid-fuzzy-win32-arm64-msvc: 2.3.3
+      rapid-fuzzy-win32-x64-msvc: 2.3.3
 
   readdirp@5.1.1: {}
 
@@ -4680,11 +4680,11 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  starlight-links-validator@0.27.2(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2):
+  starlight-links-validator@0.27.2(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2):
     dependencies:
       '@astrojs/markdown-satteri': 0.4.10
-      '@astrojs/starlight': 0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      '@astrojs/starlight': 0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       github-slugger: 2.0.0
       hast-util-from-html: 2.1.0
       is-absolute-url: 5.0.0
@@ -4698,13 +4698,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  starlight-llms-txt@0.12.0(@astrojs/markdown-satteri@0.5.1)(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2):
+  starlight-llms-txt@0.12.0(@astrojs/markdown-satteri@0.5.1)(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2):
     dependencies:
-      '@astrojs/mdx': 8.2.1(@astrojs/markdown-satteri@0.5.1)(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))
-      '@astrojs/starlight': 0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      '@astrojs/mdx': 8.2.1(@astrojs/markdown-satteri@0.5.1)(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))
+      '@astrojs/starlight': 0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
       '@types/hast': 3.0.5
       '@types/micromatch': 4.0.10
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       github-slugger: 2.0.0
       hast-util-select: 6.0.5
       micromatch: 4.0.8
@@ -4719,10 +4719,10 @@ snapshots:
       - '@astrojs/markdown-satteri'
       - supports-color
 
-  starlight-typedoc@0.23.3(@astrojs/starlight@0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3)):
+  starlight-typedoc@0.23.3(@astrojs/starlight@0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3)):
     dependencies:
-      '@astrojs/starlight': 0.43.4(astro@7.5.4(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
-      astro: 7.5.4(@types/node@26.6.12)(yaml@2.9.1)
+      '@astrojs/starlight': 0.43.4(astro@7.5.5(@types/node@26.6.12)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3)
+      astro: 7.5.5(@types/node@26.6.12)(yaml@2.9.1)
       github-slugger: 2.0.0
       typedoc: 0.28.20(typescript@6.0.3)
       typedoc-plugin-markdown: 4.14.2(typedoc@0.28.20(typescript@6.0.3))
