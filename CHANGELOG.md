@@ -1,5 +1,11 @@
 # rapid-fuzzy
 
+## 2.3.4
+
+### Patch Changes
+
+- 1cb17b9: The wasm-bindgen build is generated with wasm-bindgen 0.2.131.
+
 ## 2.3.3
 
 ### Patch Changes
